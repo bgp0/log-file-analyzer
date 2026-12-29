@@ -1,0 +1,60 @@
+2026-12-29 08:00:01 INFO Server started on port 8080
+2026-12-29 08:00:03 INFO Connected to database
+2026-12-29 08:00:00 [INFO] Request handled in 42ms
+2026-12-29 08:07:13 INFO Cache hit for key user:1042
+2026-12-29 08:14:26 DEBUG Query executed: SELECT orders
+2026-12-29 08:21:39 INFO User signed in
+2026-12-29 08:28:52 WARN Cache nearly full (87%)
+2026-12-29 08:35:05 [INFO] Health check passed
+2026-12-29 08:42:18 ERROR Database connection failed
+2026-12-29 08:49:31 INFO Email queued for delivery
+2026-12-29 08:56:44 WARN Slow query detected (1.8s)
+2026-12-29 08:03:57 ERROR Payment gateway timeout
+2026-12-29 08:10:10 [INFO] Background job finished
+2026-12-29 08:17:23 DEBUG Session token refreshed
+2026-12-29 08:24:36 INFO Request handled in 42ms
+2026-12-29 08:31:49 INFO Cache hit for key user:1042
+2026-12-29 08:38:02 DEBUG Query executed: SELECT orders
+2026-12-29 08:45:15 [INFO] User signed in
+2026-12-29 08:52:28 WARN Cache nearly full (87%)
+2026-12-29 08:59:41 INFO Health check passed
+2026-12-29 09:06:54 ERROR Database connection failed
+2026-12-29 09:13:07 INFO Email queued for delivery
+2026-12-29 09:20:20 [WARN] Slow query detected (1.8s)
+2026-12-29 09:27:33 ERROR Payment gateway timeout
+2026-12-29 09:34:46 INFO Background job finished
+2026-12-29 09:41:59 DEBUG Session token refreshed
+2026-12-29 09:48:12 INFO Request handled in 42ms
+2026-12-29 09:55:25 [INFO] Cache hit for key user:1042
+2026-12-29 09:02:38 DEBUG Query executed: SELECT orders
+2026-12-29 09:09:51 INFO User signed in
+2026-12-29 09:16:04 WARN Cache nearly full (87%)
+2026-12-29 09:23:17 INFO Health check passed
+2026-12-29 09:30:30 [ERROR] Database connection failed
+2026-12-29 09:37:43 INFO Email queued for delivery
+2026-12-29 09:44:56 WARN Slow query detected (1.8s)
+2026-12-29 09:51:09 ERROR Payment gateway timeout
+2026-12-29 09:58:22 INFO Background job finished
+2026-12-29 09:05:35 [DEBUG] Session token refreshed
+2026-12-29 10:12:48 INFO Request handled in 42ms
+2026-12-29 10:19:01 INFO Cache hit for key user:1042
+2026-12-29 10:26:14 DEBUG Query executed: SELECT orders
+2026-12-29 10:33:27 INFO User signed in
+2026-12-29 10:40:40 [WARN] Cache nearly full (87%)
+2026-12-29 10:47:53 INFO Health check passed
+2026-12-29 10:54:06 ERROR Database connection failed
+2026-12-29 10:01:19 INFO Email queued for delivery
+2026-12-29 10:08:32 WARN Slow query detected (1.8s)
+2026-12-29 10:15:45 [ERROR] Payment gateway timeout
+2026-12-29 10:22:58 INFO Background job finished
+2026-12-29 10:29:11 DEBUG Session token refreshed
+2026-12-29 10:36:24 INFO Request handled in 42ms
+2026-12-29 10:43:37 INFO Cache hit for key user:1042
+2026-12-29 10:50:50 [DEBUG] Query executed: SELECT orders
+2026-12-29 10:57:03 INFO User signed in
+2026-12-29 10:04:16 WARN Cache nearly full (87%)
+2026-12-29 10:11:29 INFO Health check passed
+2026-12-29 11:18:42 ERROR Database connection failed
+--- worker restart marker (not a log line) ---
+2026-12-29 11:05:10 CRITICAL Disk usage above 95%
+2026-12-29 11:06:00 INFO Graceful shutdown complete
